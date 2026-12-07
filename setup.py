@@ -227,7 +227,7 @@ def build_bridge() -> None:
     source = HERE / "src" / "abs-pointer-bridge.c"
     if binary.exists() and binary.stat().st_mtime >= source.stat().st_mtime:
         return
-    subprocess.run(["gcc", "-O2", "-static", "-march=btver2", "-o", str(binary), str(source)], check=True)
+    subprocess.run(["gcc", "-O2", "-static", "-march=btver2", "-o", str(binary), str(source), "-lm"], check=True)
     log("built abs-pointer-bridge")
 
 
