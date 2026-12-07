@@ -11,3 +11,4 @@
 /.emulator.lock
 *.restoring
 __pycache__/
+/mouse-bridge.log

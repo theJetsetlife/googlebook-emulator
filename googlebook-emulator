@@ -109,12 +109,19 @@ def mouse_bridge(cid: int, qemu: subprocess.Popen) -> None:
                               capture_output=True, text=True, timeout=20)
         if done.stdout.strip() == "1":
             time.sleep(5)
-            result = subprocess.run(["sh", str(HERE / "share" / "start-mouse-bridge.sh")],
-                                    env={**os.environ, "BOOT28_ADB_SERIAL": serial})
-            if result.returncode == 0:
-                print("googlebook-emulator: mouse bridge running", flush=True)
-            else:
-                notify("could not start the mouse bridge")
+            with open(HERE / "mouse-bridge.log", "w") as log:
+                subprocess.run(["sh", str(HERE / "share" / "start-mouse-bridge.sh")], stdout=log, stderr=subprocess.STDOUT,
+                               env={**os.environ, "BOOT28_ADB_SERIAL": serial})
+            # The script's exit status is not reliable (adb shell, background
+            # start); check that the bridge process is running in Android.
+            for _ in range(6):
+                running = subprocess.run(["adb", "-s", serial, "shell", "pidof", "abs-pointer-bridge"],
+                                         capture_output=True, text=True, timeout=20)
+                if running.stdout.strip():
+                    print("googlebook-emulator: mouse bridge running", flush=True)
+                    return
+                time.sleep(2)
+            notify("could not start the mouse bridge; see mouse-bridge.log")
             return
         time.sleep(5)
 
