@@ -1,0 +1,13 @@
+# Images and per-machine state (fetched or created by setup.py)
+/BOOT28-development.raw
+/boot/
+/session.qcow2
+/session.qcow2.creating
+/runtime/
+/abs-pointer-bridge
+/.downloads/
+/serial.log
+/qmp.sock
+/.emulator.lock
+*.restoring
+__pycache__/

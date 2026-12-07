@@ -1,0 +1,166 @@
+{
+  "format": "BOOT28-cleanroom-input-bundle-v1",
+  "repository": "theJetsetlife/googlebook-android-ps4",
+  "release_tag": "boot28-cleanroom-inputs-candidate024q-virgl-010-2026-12-07",
+  "note": "Subset of the BOOT28 cleanroom input bundle: the candidate024q-virgl-010 disk, its QEMU kernel, initramfs and firmware.",
+  "entries": [
+    {
+      "name": "qemu_initramfs",
+      "relative_path": "boot/initramfs.cpio.gz",
+      "kind": "file",
+      "mode": "0o644",
+      "size_bytes": 7695832,
+      "sha256": "6a07862f0d16c67a8a7fc3ad6f5be88eb48bafea981157c5fd024d4dc87251eb",
+      "chunks": [
+        {
+          "asset": "candidates__candidate012-qemu-boot-002__initramfs.cpio.gz.part000.zst",
+          "uncompressed_size_bytes": 7695832,
+          "uncompressed_sha256": "6a07862f0d16c67a8a7fc3ad6f5be88eb48bafea981157c5fd024d4dc87251eb",
+          "asset_size_bytes": 7696019,
+          "asset_sha256": "a3969b9928ab056306c9cf84257950ea5b78c64221e8536f3990ccd87ff54e01"
+        }
+      ]
+    },
+    {
+      "name": "qemu_kernel",
+      "relative_path": "boot/bzImage",
+      "kind": "file",
+      "mode": "0o644",
+      "size_bytes": 18289664,
+      "sha256": "1dc851f5ab070fd7d0e9f7fdeab31728a13ee9e9aabff5b2048adabf8bc4ee35",
+      "chunks": [
+        {
+          "asset": "kernel__boot28-qemu-android-base-rust-20261206-005__bzImage.part000.zst",
+          "uncompressed_size_bytes": 18289664,
+          "uncompressed_sha256": "1dc851f5ab070fd7d0e9f7fdeab31728a13ee9e9aabff5b2048adabf8bc4ee35",
+          "asset_size_bytes": 18177319,
+          "asset_sha256": "c4ccf769db36fe760c8595adae81ce2ce459faaaac2b58460015be68c1e8be32"
+        }
+      ]
+    },
+    {
+      "name": "extra:qemu/source-11.1.3-osxsave/pc-bios",
+      "relative_path": "boot/pc-bios",
+      "kind": "directory-tar",
+      "size_bytes": 28764160,
+      "sha256": "0dc07a353d88b8f73f0d2a1dd86e613b06006fb296e274e2f5cd1f4f16e86c83",
+      "chunks": [
+        {
+          "asset": "qemu__source-11.1.3-osxsave__pc-bios.tar.part000.zst",
+          "uncompressed_size_bytes": 28764160,
+          "uncompressed_sha256": "0dc07a353d88b8f73f0d2a1dd86e613b06006fb296e274e2f5cd1f4f16e86c83",
+          "asset_size_bytes": 19206345,
+          "asset_sha256": "b8b0f292038979feb3d5e56ed94d658272af57205975da7918a3bc2e7a41836c"
+        }
+      ]
+    },
+    {
+      "name": "extra:preserved/desktop-working-candidate024q-virgl-010-2026-12-07/candidate/assembled/BOOT28-development.raw",
+      "relative_path": "BOOT28-development.raw",
+      "kind": "file",
+      "mode": "0o644",
+      "size_bytes": 19786646016,
+      "sha256": "1ad6bbe54c1645281f25328d18de5f007bc44bd81277b7ecb496962c4f1f1a2a",
+      "chunks": [
+        {
+          "asset": "preserved__desktop-working-candidate024q-virgl-010-2026-12-07__candidate__assembled__BOOT28-development.raw.part000.zst",
+          "uncompressed_size_bytes": 1500000000,
+          "uncompressed_sha256": "37d9b0877caec31fa0d41e4ba765a5b28eb64de18c1b78d7edd9f2d7677b24dc",
+          "asset_size_bytes": 809843970,
+          "asset_sha256": "3731c144b370df660cfbfdcffe51f5fcf361698572abe33d5b88c30bd28b6477"
+        },
+        {
+          "asset": "preserved__desktop-working-candidate024q-virgl-010-2026-12-07__candidate__assembled__BOOT28-development.raw.part001.zst",
+          "uncompressed_size_bytes": 1500000000,
+          "uncompressed_sha256": "433525a5963bd1c6697d485356a1a8705f1d9463547cff420b2f7842b797edfc",
+          "asset_size_bytes": 1398119497,
+          "asset_sha256": "2794921f86a0f6518e9302a67fab8a515c889ca57f3fc9d7ebe724c8399a9c6f"
+        },
+        {
+          "asset": "preserved__desktop-working-candidate024q-virgl-010-2026-12-07__candidate__assembled__BOOT28-development.raw.part002.zst",
+          "uncompressed_size_bytes": 1500000000,
+          "uncompressed_sha256": "bd200efe654fb8e3bc56d5ab98398f93d061f26f1fc3b35b5a2bd93bbe892d79",
+          "asset_size_bytes": 1499752952,
+          "asset_sha256": "6709d6fc76bf2f05b0f8659fab35a85434d17cd773dee852430a06e4ed3eeb34"
+        },
+        {
+          "asset": "preserved__desktop-working-candidate024q-virgl-010-2026-12-07__candidate__assembled__BOOT28-development.raw.part003.zst",
+          "uncompressed_size_bytes": 1500000000,
+          "uncompressed_sha256": "a0c69670c4a8054f9c2ec84a28d8c6741a6c6d327973876837e2dd47102796e9",
+          "asset_size_bytes": 1499785622,
+          "asset_sha256": "9940a4b3b44fd97b61e1e4743b22a8dc4b2e9b7b0219b8319f1711d3fea7659b"
+        },
+        {
+          "asset": "preserved__desktop-working-candidate024q-virgl-010-2026-12-07__candidate__assembled__BOOT28-development.raw.part004.zst",
+          "uncompressed_size_bytes": 1500000000,
+          "uncompressed_sha256": "659d20d21b8ae318bcd1ba09c7727d917c4cb7a45a48203d0498c17fac17f172",
+          "asset_size_bytes": 1300649617,
+          "asset_sha256": "fe707aff7c4dcece67e63e4440c8219d9012e1ddfe61d75f1b5c3689f31c960a"
+        },
+        {
+          "asset": "preserved__desktop-working-candidate024q-virgl-010-2026-12-07__candidate__assembled__BOOT28-development.raw.part005.zst",
+          "uncompressed_size_bytes": 1500000000,
+          "uncompressed_sha256": "55954bbebb8de84e248170ecd9be21502bda9e800c5093b9ff86ee77413b556a",
+          "asset_size_bytes": 1183322743,
+          "asset_sha256": "252292db5c24823e7abe419ea20e62c88c12885a0f6797e6efb3b8b3600fd568"
+        },
+        {
+          "asset": "preserved__desktop-working-candidate024q-virgl-010-2026-12-07__candidate__assembled__BOOT28-development.raw.part006.zst",
+          "uncompressed_size_bytes": 1500000000,
+          "uncompressed_sha256": "1c5954e1c91f0fbe1c554067e042203a9a1259f439c126b08652b23bcb216065",
+          "asset_size_bytes": 47044,
+          "asset_sha256": "6cdc87b656b1ae7c5acb1642671a126a6272b8a55b19f009c559471e7ae57f65"
+        },
+        {
+          "asset": "preserved__desktop-working-candidate024q-virgl-010-2026-12-07__candidate__assembled__BOOT28-development.raw.part007.zst",
+          "uncompressed_size_bytes": 1500000000,
+          "uncompressed_sha256": "1c5954e1c91f0fbe1c554067e042203a9a1259f439c126b08652b23bcb216065",
+          "asset_size_bytes": 47044,
+          "asset_sha256": "6cdc87b656b1ae7c5acb1642671a126a6272b8a55b19f009c559471e7ae57f65"
+        },
+        {
+          "asset": "preserved__desktop-working-candidate024q-virgl-010-2026-12-07__candidate__assembled__BOOT28-development.raw.part008.zst",
+          "uncompressed_size_bytes": 1500000000,
+          "uncompressed_sha256": "1c5954e1c91f0fbe1c554067e042203a9a1259f439c126b08652b23bcb216065",
+          "asset_size_bytes": 47044,
+          "asset_sha256": "6cdc87b656b1ae7c5acb1642671a126a6272b8a55b19f009c559471e7ae57f65"
+        },
+        {
+          "asset": "preserved__desktop-working-candidate024q-virgl-010-2026-12-07__candidate__assembled__BOOT28-development.raw.part009.zst",
+          "uncompressed_size_bytes": 1500000000,
+          "uncompressed_sha256": "a9d9cb94ddf6a4b60a88ecad93bfe3e59012e6ffb762f53f9afd986d3e09b95e",
+          "asset_size_bytes": 120977342,
+          "asset_sha256": "ed7dd5844de7db8344946076b193afa7adfdd3ef8cec9e7ac1b66453ec5530bc"
+        },
+        {
+          "asset": "preserved__desktop-working-candidate024q-virgl-010-2026-12-07__candidate__assembled__BOOT28-development.raw.part010.zst",
+          "uncompressed_size_bytes": 1500000000,
+          "uncompressed_sha256": "1c5954e1c91f0fbe1c554067e042203a9a1259f439c126b08652b23bcb216065",
+          "asset_size_bytes": 47044,
+          "asset_sha256": "6cdc87b656b1ae7c5acb1642671a126a6272b8a55b19f009c559471e7ae57f65"
+        },
+        {
+          "asset": "preserved__desktop-working-candidate024q-virgl-010-2026-12-07__candidate__assembled__BOOT28-development.raw.part011.zst",
+          "uncompressed_size_bytes": 1500000000,
+          "uncompressed_sha256": "1c5954e1c91f0fbe1c554067e042203a9a1259f439c126b08652b23bcb216065",
+          "asset_size_bytes": 47044,
+          "asset_sha256": "6cdc87b656b1ae7c5acb1642671a126a6272b8a55b19f009c559471e7ae57f65"
+        },
+        {
+          "asset": "preserved__desktop-working-candidate024q-virgl-010-2026-12-07__candidate__assembled__BOOT28-development.raw.part012.zst",
+          "uncompressed_size_bytes": 1500000000,
+          "uncompressed_sha256": "8dae275c6c5ea3954ac6778edb3e115f233b3d3f18bec371fc0f79371b21d0d7",
+          "asset_size_bytes": 311368138,
+          "asset_sha256": "93891359d26894e609a403c2bd6b5b40847298a09212239a0be559659fa7328d"
+        },
+        {
+          "asset": "preserved__desktop-working-candidate024q-virgl-010-2026-12-07__candidate__assembled__BOOT28-development.raw.part013.zst",
+          "uncompressed_size_bytes": 286646016,
+          "uncompressed_sha256": "3994c6284ece9876c065050af463ad86fbceaa2968c25561c0dece88b433173c",
+          "asset_size_bytes": 10627,
+          "asset_sha256": "5d7fec8282b215ba467df168d6ac2ba858659fdc7d7bbea27eaef674669d01c0"
+        }
+      ]
+    }
+  ]
+}
