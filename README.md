@@ -1,6 +1,20 @@
-# Googlebook Emulator
+# Googlebook Emulator for PS4
 
-A self-contained QEMU/KVM emulator for the BOOT28 Android 17 Googlebook desktop (the `candidate024q-virgl-010` build), with VirGL graphics, a 1080p window or full screen, networking, ADB and an absolute-pointer bridge that keeps the Android cursor on the host pointer.
+A self-contained QEMU/KVM emulator for **BOOT28**: the native Android 17 Googlebook desktop being ported to the **Sony PlayStation 4**. It runs the PS4 build (`candidate024q-virgl-010`) on a Linux PC, so the PS4 Android system can be used, tested and developed without the console.
+
+What it reproduces from the PS4:
+
+- **CPU:** the guest sees the PS4's AMD Jaguar (family 16h) CPU, with the same identity and instruction-set extensions. Instructions the Jaguar lacks, such as AVX2, BMI2, FMA, SHA and VAES, are turned off. Code that would crash on the console therefore crashes here as well.
+- **Software:** the disk is the BOOT28 PS4 image itself: the Googlebook ("Ruby") Android 17 system with the libraries that needed rebuilding (BoringSSL, zlib, libhwui, Mesa) compiled for the Jaguar (`-march=btver2`), plus the PS4 vendor image. The kernel is the BOOT28 Android 6.18 kernel, built with QEMU's device drivers instead of the PS4's.
+
+What it does not reproduce: the PS4's own hardware, meaning the Radeon GCN GPU, the Aeolia/Belize south bridge, the HDD controller and the controllers. In their place it uses:
+
+- VirGL graphics (virtio-gpu) with a 1080p window or full screen;
+- a virtual SATA disk;
+- virtio networking with ADB;
+- USB keyboard and tablet input, plus an absolute-pointer bridge that keeps the Android cursor on the host pointer.
+
+Running on a real PS4 is a separate step of the BOOT28 project.
 
 ## Requirements
 
